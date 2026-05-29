@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>🌾 Projeto Agrinho 2026</title>
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Projeto Agrinho 2026 - Festejando a conexão campo e cidade: inovação, cultura e sustentabilidade." />
+    <meta name="theme-color" content="#0f2027" />
+</head>
+
+<body>
+    <!-- Checkboxes de controle de estado -->
+    <input type="checkbox" id="toggle" hidden aria-label="Alternar visualização entre tela inicial e conteúdo principal" />
+    <input type="checkbox" id="theme-toggle" hidden aria-label="Alternar entre tema claro e escuro" />
+    <input type="checkbox" id="font-size-toggle" hidden aria-label="Alternar tamanho da fonte" />
+
+    <!-- Container da página para aplicar estilos -->
+    <div class="page-container">
+        <!-- Label para o checkbox, atua como botão Explorar -->
+        <label for="toggle" id="btn-explorar" class="btn-primaria">Explorar</label>
+
+        <!-- Header pequeno, aparece quando checkbox está marcado -->
+        <header id="header-pequeno">
+            <div class="header-content">
+                <div class="header-title">
+                    <span class="header-emoji">🌾</span>
+                    <span class="header-text">Agrinho 2026</span>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <nav class="nav-desktop">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#resultados" class="nav-link">Resultados</a>
+                    <a href="#parcerias" class="nav-link">Parcerias</a>
+                    <a href="#participar" class="nav-link">Participar</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                    
+                    <!-- Controles de Acessibilidade Desktop -->
+                    <div class="accessibility-controls-desktop">
+                        <!-- Toggle de tema -->
+                        <div class="theme-controls"> 
+                            <label for="theme-toggle" class="theme-toggle" title="Alternar tema">
+                                <span class="theme-icon-dark">🌙</span>
+                                <span class="theme-icon-light">☀️</span>
+                            </label>
+                        </div>
+                        <!-- Controle de fonte -->
+                        <div class="font-controls">
+                            <label for="font-size-toggle" class="font-size-btn" title="Aumentar/Diminuir fonte">
+                                <span class="font-icon">Aa</span>
+                            </label>
+                        </div>
+                    </div>
+                    <label for="toggle" class="btn-voltar">Voltar</label>
+                </nav>
+
+                <!-- Hamburger Menu -->
+                <input type="checkbox" id="menu-toggle" hidden aria-label="Abrir menu de navegação" />
+                <label for="menu-toggle" class="hamburger-btn" aria-label="Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </label>
+                
+                <!-- Menu Mobile -->
+                <nav class="mobile-menu">
+                    <!-- Links de Navegação -->
+                    <div class="mobile-nav">
+                        <a href="#sobre" class="nav-link">Sobre</a>
+                        <a href="#resultados" class="nav-link">Resultados</a>
+                        <a href="#parcerias" class="nav-link">Parcerias</a>
+                        <a href="#participar" class="nav-link">Participar</a>
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </div>
+
+                    <!-- Controles de Acessibilidade Mobile -->
+                    <div class="accessibility-controls">
+                        <!-- Toggle de tema -->
+                        <div class="theme-controls"> 
+                            <label for="theme-toggle" class="theme-toggle" title="Alternar tema">
+                                <span class="theme-icon-dark">🌙</span>
+                                <span class="theme-icon-light">☀️</span>
+                            </label>
+                        </div>
+                        <!-- Controle de fonte -->
+                        <div class="font-controls">
+                            <label for="font-size-toggle" class="font-size-btn" title="Aumentar/Diminuir fonte">
+                                <span class="font-icon">Aa</span>
+                            </label>
+                        </div>
+                    </div>
+                    <label for="toggle" class="btn-voltar">Voltar</label>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Tela inicial (hero grande) -->
+        <div id="hero" class="hero">
+            <div class="hero-content">
+                <h1 id="titulo-hero">🌾Agrinho 2026</h1>
+                <p><strong>Festejando a conexão campo e cidade: inovação, cultura e sustentabilidade.</strong></p>
+            </div>
+        </div>
+
+        <!-- Conteúdo principal -->
+        <main id="main-content">
+
+            <section id="sobre" class="bloco glass">
+                <h2>🌱 Sobre o Projeto</h2>
+                <p>
+                    O Agrinho 2026 promove a importância de um agro forte, moderno e sustentável,
+                    mostrando que produção agrícola e preservação ambiental podem caminhar juntas.
+                    Nosso objetivo é conscientizar sobre o equilíbrio entre o desenvolvimento no campo
+                    e o cuidado com os recursos naturais.
+                </p>
+            
+                <p>
+                    O projeto incentiva práticas sustentáveis como economia de água, preservação do solo,
+                    reflorestamento, agricultura de baixo impacto ambiental e uso de tecnologias inteligentes
+                    para aumentar a produtividade sem prejudicar a natureza.
+                </p>
+            
+                <p>
+                    Através da educação ambiental, buscamos valorizar o produtor rural e destacar seu papel
+                    fundamental na produção de alimentos, na preservação da biodiversidade e no fortalecimento
+                    da economia sustentável.
+                </p>
+            
+                <p>
+                    Também apresentamos soluções inovadoras utilizadas no campo, como irrigação automatizada,
+                    sensores climáticos, energia renovável e monitoramento ambiental, demonstrando como a
+                    tecnologia pode ajudar a construir um futuro mais equilibrado e responsável.
+                </p>
+            
+                <p>
+                    O Agro Forte 2026 reforça a ideia de que cuidar do meio ambiente é garantir alimento,
+                    qualidade de vida e sustentabilidade para as próximas gerações.
+                </p>
+
+            </section>
+            
+            <section id="resultados" class="bloco glass">
+                <h2>📈 Resultados Esperados</h2>
+            
+                <div class="progress-container">
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>💧 Economia de água na agricultura</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="progress-bar"></div>
+                    </div>
+            
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>🌳 Áreas reflorestadas</span>
+                            <span>120+</span>
+                        </div>
+                        <div class="progress-bar"></div>
+                    </div>
+            
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>🚜 Tecnologias sustentáveis aplicadas</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar"></div>
+                    </div>
+            
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>♻️ Redução de impactos ambientais</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="parcerias" class="bloco glass">
+                <h2>🤝 Parcerias Sustentáveis</h2>
+            
+                <p>
+                    Em parceria com escolas, cooperativas, universidades e organizações ambientais,
+                    desenvolvemos ações voltadas à agricultura sustentável, preservação ambiental
+                    e inovação tecnológica no campo.
+                </p>
+            
+                <div class="partnership-cards">
+            
+                    <div class="partnership-card">
+                        <div class="partnership-icon">🎓</div>
+                        <h3>Universidade Rural</h3>
+                        <p>
+                            Pesquisas sobre agricultura sustentável, preservação do solo
+                            e tecnologias ambientais.
+                        </p>
+                    </div>
+            
+                    <div class="partnership-card">
+                        <div class="partnership-icon">🌱</div>
+                        <h3>Cooperativa Agro Verde</h3>
+                        <p>
+                            Incentivo à produção consciente, agricultura familiar
+                            e uso responsável dos recursos naturais.
+                        </p>
+                    </div>
+            
+                    <div class="partnership-card">
+                        <div class="partnership-icon">🌳</div>
+                        <h3>Instituto Ambiental</h3>
+                        <p>
+                            Projetos de reflorestamento, recuperação de nascentes
+                            e preservação da biodiversidade.
+                        </p>
+                    </div>
+            
+                    <div class="partnership-card">
+                        <div class="partnership-icon">📡</div>
+                        <h3>Tecnologia no Campo</h3>
+                        <p>
+                            Desenvolvimento de irrigação inteligente, sensores climáticos
+                            e monitoramento sustentável da produção agrícola.
+                        </p>
+                    </div>
+            
+                </div>
+            </section>
+            
+            <section id="participar" class="bloco glass">
+                <h2>🌱 Como Participar?</h2>
+            
+                <p>
+                    Você pode participar apoiando ações ambientais, campanhas de reflorestamento,
+                    projetos de agricultura sustentável e iniciativas de conscientização ecológica.
+                </p>
+            
+                <p>
+                    Juntos podemos fortalecer um agro moderno, produtivo e comprometido
+                    com o futuro do planeta.
+                </p>
+            </section>
+            
+            <section class="cards-container">
+            
+                <div class="card glass" tabindex="0" role="article" aria-labelledby="producao-title">
+                    <h3 id="producao-title">🚜 Produção Sustentável</h3>
+                    <p>
+                        Técnicas modernas aumentam a produtividade agrícola
+                        reduzindo desperdícios e impactos ambientais.
+                    </p>
+                </div>
+            
+                <div class="card glass" tabindex="0" role="article" aria-labelledby="agua-title">
+                    <h3 id="agua-title">💧 Uso Consciente da Água</h3>
+                    <p>
+                        Sistemas inteligentes de irrigação ajudam a economizar água
+                        e melhorar a eficiência no campo.
+                    </p>
+                </div>
+            
+                <div class="card glass" tabindex="0" role="article" aria-labelledby="natureza-title">
+                    <h3 id="natureza-title">🌳 Preservação Ambiental</h3>
+                    <p>
+                        A preservação das florestas, rios e nascentes é essencial
+                        para manter o equilíbrio ecológico.
+                    </p>
+                </div>
+            
+                <div class="card glass" tabindex="0" role="article" aria-labelledby="impacto-title">
+                    <h3 id="impacto-title">📊 Impacto Positivo</h3>
+                    <p>
+                        O agro sustentável fortalece a economia,
+                        gera empregos e protege o meio ambiente.
+                    </p>
+                </div>
+            
+            </section>
+            
+            <section class="bloco glass">
+                <h2>🌍 Curiosidades sobre Sustentabilidade no Agro</h2>
+            
+                <div class="curiosidades-list">
+            
+                    <div class="curiosidade-item">
+                        <div class="curiosidade-icon">🚜</div>
+                        <p>
+                            O Brasil é referência mundial em tecnologia agrícola sustentável.
+                        </p>
+                    </div>
+            
+                    <div class="curiosidade-item">
+                        <div class="curiosidade-icon">💧</div>
+                        <p>
+                            Irrigação inteligente pode reduzir o desperdício de água em até 50%.
+                        </p>
+                    </div>
+            
+                    <div class="curiosidade-item">
+                        <div class="curiosidade-icon">🌳</div>
+                        <p>
+                            A preservação das matas ciliares protege rios, animais e o solo.
+                        </p>
+                    </div>
+            
+                    <div class="curiosidade-item">
+                        <div class="curiosidade-icon">♻️</div>
+                        <p>
+                            A agricultura sustentável ajuda no combate às mudanças climáticas.
+                        </p>
+                    </div>
+            
+                    <div class="curiosidade-item">
+                        <div class="curiosidade-icon">📡</div>
+                        <p>
+                            Sensores e drones agrícolas aumentam a produtividade com menor impacto ambiental.
+                        </p>
+                    </div>
+            
+                </div>
+            </section>
+            
+            <section class="bloco glass" id="contato">
+                <h2>📬 Entre em Contato</h2>
+            
+                <div class="contato-content">
+                    <p>
+                        Quer saber mais sobre sustentabilidade no agro?
+                        Entre em contato e participe dessa transformação!
+                    </p>
+            
+                    <div class="contato-buttons">
+            
+                        <a href="mailto:felipegsantana08@gmail.com?subject=Contato%20Projeto%20Agro%20Forte%202026&body=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20Projeto%20Agro%20Forte%202026."
+                        class="btn-primaria">
+                            ✉️ Enviar por Cliente de E-mail
+                        </a>
+            
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=felipegsantana08@gmail.com&su=Contato%20Projeto%20Agro%20Forte%202026&body=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20Projeto%20Agro%20Forte%202026."
+                        target="_blank"
+                        class="btn-primaria">
+                            📧 Abrir no Gmail
+                        </a>
+            
+                    </div>
+                </div>
+            </section>            
+
+            <footer>
+                <p>
+                  Desenvolvido por 
+                  <a href="https://github.com/s4ntana07" class="footer-link" target="_blank" rel="noopener noreferrer">
+                    Felipe Santana
+                  </a> — Agrinho 2026
+                </p>
+              </footer>
+              
+        </main>
+    </div>
+</body>
+
+</html>
